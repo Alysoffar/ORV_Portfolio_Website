@@ -1,0 +1,158 @@
+.astronaut-greeting {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(135deg, #0a0a23 0%, #1a1a2e 50%, #2a1a4e 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  overflow: hidden;
+}
+
+.stars-bg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+}
+
+.star-particle {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: #fff;
+  border-radius: 50%;
+  animation: twinkleFloat 3s infinite ease-in-out;
+}
+
+@keyframes twinkleFloat {
+  0%, 100% { 
+    opacity: 0.3;
+    transform: translateY(0) scale(0.5);
+  }
+  50% { 
+    opacity: 1;
+    transform: translateY(-10px) scale(1.2);
+  }
+}
+
+.astronaut-figure {
+  position: relative;
+  margin-bottom: 2rem;
+  animation: floatAstronaut 4s infinite ease-in-out;
+}
+
+@keyframes floatAstronaut {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-20px) rotate(5deg); }
+}
+
+.astronaut-body {
+  font-size: 6rem;
+  filter: drop-shadow(0 0 20px #00ffff);
+}
+
+.helmet-glow {
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 255, 255, 0.3) 0%, transparent 70%);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.3; transform: translateX(-50%) scale(0.8); }
+  50% { opacity: 0.8; transform: translateX(-50%) scale(1.2); }
+}
+
+.greeting-text {
+  text-align: center;
+  max-width: 800px;
+  padding: 0 2rem;
+}
+
+.orv-title {
+  font-size: 3rem;
+  color: #00ffff;
+  text-shadow: 
+    0 0 10px #00ffff,
+    0 0 20px #00ffff,
+    0 0 40px #00ffff;
+  margin-bottom: 1.5rem;
+  font-family: 'Cinzel', serif;
+  animation: titleGlow 3s infinite alternate;
+}
+
+@keyframes titleGlow {
+  0% { text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 40px #00ffff; }
+  100% { text-shadow: 0 0 15px #00ffff, 0 0 30px #00ffff, 0 0 60px #00ffff; }
+}
+
+.astronaut-dialogue {
+  font-size: 1.4rem;
+  color: #ffffff;
+  margin-bottom: 1rem;
+  font-style: italic;
+  border-left: 3px solid #00ffff;
+  padding-left: 1rem;
+  animation: fadeInUp 2s ease-out 1s both;
+}
+
+.narrative-text {
+  font-size: 1.1rem;
+  color: #cccccc;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+  animation: fadeInUp 2s ease-out 2s both;
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.begin-journey-btn {
+  background: linear-gradient(135deg, #00ffff 0%, #0099cc 100%);
+  color: #0a0a23;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+  transition: all 0.3s ease;
+  animation: fadeInUp 2s ease-out 3s both;
+}
+
+.begin-journey-btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 30px rgba(0, 255, 255, 0.8);
+}
+
+@media (max-width: 768px) {
+  .orv-title {
+    font-size: 2rem;
+  }
+  .astronaut-body {
+    font-size: 4rem;
+  }
+  .astronaut-dialogue {
+    font-size: 1.2rem;
+  }
+}

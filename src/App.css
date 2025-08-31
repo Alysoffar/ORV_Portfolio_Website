@@ -1,0 +1,71 @@
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+body, html, .cosmic-portfolio {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0a0a23 0%, #1a1a2e 100%);
+  color: #fff;
+  font-family: 'Montserrat', 'Cinzel', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.cosmic-portfolio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100vw;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.starmap-scene {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(ellipse at center, #2a1a4e 0%, #1a1a2e 50%, #0a0a23 100%);
+  padding: 2rem;
+}
+
+.scene-title {
+  font-size: 3rem;
+  color: #00ffff;
+  font-family: 'Cinzel', serif;
+  text-shadow: 0 0 30px #00ffff;
+  margin-bottom: 1rem;
+  text-align: center;
+  animation: titleGlow 3s infinite alternate;
+}
+
+@keyframes titleGlow {
+  0% { text-shadow: 0 0 30px #00ffff; }
+  100% { text-shadow: 0 0 50px #00ffff, 0 0 70px #00ffff; }
+}
+
+.scene-description {
+  font-size: 1.3rem;
+  color: #cccccc;
+  text-align: center;
+  margin-bottom: 2rem;
+  max-width: 600px;
+}
+
+@media (max-width: 600px) {
+  .cosmic-portfolio {
+    padding: 0 0.5rem;
+  }
+  .scene-title {
+    font-size: 2rem;
+  }
+  .scene-description {
+    font-size: 1.1rem;
+  }
+}

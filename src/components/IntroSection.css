@@ -1,0 +1,85 @@
+.intro-section {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(ellipse at center, #1a1a2e 0%, #0a0a23 100%);
+  overflow: hidden;
+}
+.starry-bg {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+.star-animation {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0; 
+  left: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+.content {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  padding: 2rem;
+}
+.star {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: #fff;
+  border-radius: 50%;
+  box-shadow: 0 0 8px #00ffff, 0 0 16px #0ff;
+  opacity: 0.8;
+  animation: twinkle 2s infinite;
+}
+@keyframes twinkle {
+  0%, 100% { opacity: 0.8; }
+  50% { opacity: 0.2; }
+}
+.glow-text {
+  color: #00ffff;
+  text-shadow: 0 0 20px #00ffff, 0 0 40px #0ff;
+  font-size: 2.5rem;
+  font-family: 'Cinzel', serif;
+  animation: fadeInStory 2s ease-in;
+  z-index: 10;
+  position: relative;
+}
+@keyframes fadeInStory {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.bio-text {
+  color: #fff;
+  font-size: 1.2rem;
+  margin-top: 1rem;
+  z-index: 10;
+  position: relative;
+  text-align: center;
+  max-width: 600px;
+}
+.journey-animation {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #00ffff 0%, #0a0a23 100%);
+  opacity: 0.3;
+  animation: pulseJourney 2s infinite;
+  margin: 2rem auto 0 auto;
+}
+@keyframes pulseJourney {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 0.7; }
+}

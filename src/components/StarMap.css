@@ -1,0 +1,7 @@
+.star-map-canvas {
+  background: #0a0a23;
+  border-radius: 16px;
+  box-shadow: 0 0 40px #00ffff44;
+  margin: 2rem 0;
+  overflow: hidden;
+}
